@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "ProyectoIntegradorII",
+			"path": "."
+		},
+		{
+			"name": "example01",
+			"path": "../../../Documents/PlatformIO/Projects/example01"
+		}
+	],
+	"settings": {}
+}
